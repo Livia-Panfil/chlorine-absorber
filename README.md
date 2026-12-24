@@ -4,6 +4,10 @@ If chlorine leaks in a plant, the contaminated air has to be cleaned before it r
 
 *University project with Damini Deepak Sonawane, Niurka Gonçalves Patricio and Sebastián Guillermo Vásquez Lecaros. Tools: Excel, MATLAB, Aspen Plus.*
 
+![3D animation of the chlorine absorber: gas cleaning, solution tanks and the emergency switch to the fresh tank](chlorine-absorber.gif)
+
+*Animation of the plant: gas cleaning, the solution tanks, and the switch to the fresh tank in an emergency.*
+
 ## The task
 
 Handle an emergency release of 2,500 kg/h of chlorine for half an hour, and leave no more than 3 mg/Nm³ in the cleaned gas.
